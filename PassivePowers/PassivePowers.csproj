@@ -117,6 +117,7 @@
             <CopyToOutputDirectory>Always</CopyToOutputDirectory>
         </Content>
         <EmbeddedResource Include="translations\English.yml"/>
+        <EmbeddedResource Include="translations\Ukrainian.yml"/>
     </ItemGroup>
     <ItemGroup>
       <None Include="App.config" />
